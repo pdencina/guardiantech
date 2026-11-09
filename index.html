@@ -499,63 +499,7 @@
     .service-card h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
     .service-card p { font-size: 13px; color: var(--text2); line-height: 1.6; }
 
-    /* ─── PROMO ─── */
-    .promo-section { background: var(--bg2); border-top: 1px solid var(--border2); border-bottom: 1px solid var(--border2); }
-    .promo-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
-    .promo-badge {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: rgba(255,145,0,0.1); border: 1px solid rgba(255,145,0,0.3);
-      color: var(--orange); font-size: 12px; font-weight: 500;
-      padding: 6px 14px; border-radius: 100px; margin-bottom: 20px;
-    }
-    .promo-price {
-      font-family: 'Rajdhani', sans-serif; font-size: 52px;
-      font-weight: 700; color: var(--accent); line-height: 1; margin-bottom: 8px;
-    }
-    .promo-price-note { font-size: 13px; color: var(--text3); margin-bottom: 28px; }
-    .promo-note {
-      font-size: 12px; color: var(--text3); line-height: 1.5;
-      background: rgba(255,255,255,0.03); border: 1px solid var(--border2);
-      border-radius: 8px; padding: 12px 14px; margin-bottom: 24px;
-    }
-    .kit-features { list-style: none; margin-bottom: 32px; display: flex; flex-direction: column; gap: 10px; }
-    .kit-features li { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--text2); }
-    .check {
-      width: 20px; height: 20px; background: rgba(0,230,118,0.1);
-      border: 1px solid rgba(0,230,118,0.3); border-radius: 50%;
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-    }
-    .check::after {
-      content: ''; display: block; width: 6px; height: 9px;
-      border-right: 1.5px solid var(--green); border-bottom: 1.5px solid var(--green);
-      transform: rotate(45deg) translate(-1px, -1px);
-    }
-    .kit-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 16px; padding: 32px; text-align: center;
-    }
-    .kit-visual {
-      width: 100px; height: 100px; background: var(--accent-dim);
-      border: 2px solid var(--border); border-radius: 50%;
-      margin: 0 auto 24px; display: flex; align-items: center; justify-content: center;
-    }
-    .kit-visual svg { width: 44px; height: 44px; stroke: var(--accent); fill: none; stroke-width: 1.5; }
-    .kit-items { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .kit-item {
-      background: var(--bg); border: 1px solid var(--border2);
-      border-radius: 8px; padding: 12px; font-size: 13px; color: var(--text2);
-    }
-    .kit-item strong { display: block; font-family: 'Rajdhani', sans-serif; font-size: 18px; color: var(--text); font-weight: 600; }
-
-    /* ─── POR QUÉ + PROCESO ─── */
-    .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
-    .why-card { padding: 28px; border: 1px solid var(--border2); border-radius: 10px; background: var(--bg2); }
-    .why-num {
-      font-family: 'Rajdhani', sans-serif; font-size: 42px; font-weight: 700;
-      color: var(--accent); opacity: 0.3; line-height: 1; margin-bottom: 12px;
-    }
-    .why-card h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
-    .why-card p { font-size: 14px; color: var(--text2); line-height: 1.6; }
+    /* ─── PROCESO ─── */
 
     .process-section { background: var(--bg2); border-top: 1px solid var(--border2); border-bottom: 1px solid var(--border2); }
     .process-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0; }
@@ -810,55 +754,21 @@
     .wa-float:hover { transform: scale(1.08); }
     .wa-float svg { width: 28px; height: 28px; fill: #fff; }
 
-    /* ─── AGENDAR / CALENDARIO ─── */
-    .agendar-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
-    .calendar-card {
-      background: var(--bg2); border: 1px solid var(--border2);
-      border-radius: 14px; padding: 24px; user-select: none;
+    /* ─── SERVICIOS ESPECIALIZADOS, POR QUÉ ELEGIRNOS Y GALERÍA ─── */
+    .seg-more { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin-top: 32px; }
+    .seg-more-label { font-size: 13px; color: var(--text3); margin-right: 4px; }
+    .seg-more a, .seg-more span:not(.seg-more-label) {
+      font-size: 14px; border: 1px solid var(--border2); border-radius: 100px; padding: 8px 16px; color: var(--text2); text-decoration: none;
     }
-    .calendar-header {
-      display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;
-    }
-    .cal-month {
-      font-family: 'Rajdhani', sans-serif; font-size: 20px; font-weight: 600; color: var(--text);
-    }
-    .cal-nav {
-      background: var(--surface); border: 1px solid var(--border2); color: var(--accent);
-      width: 36px; height: 36px; border-radius: 8px; font-size: 20px;
-      display: flex; align-items: center; justify-content: center; cursor: pointer;
-      transition: border-color 0.2s, background 0.2s;
-    }
-    .cal-nav:hover { border-color: var(--accent); background: var(--accent-dim); }
-    .calendar-weekdays {
-      display: grid; grid-template-columns: repeat(7, 1fr); text-align: center;
-      margin-bottom: 8px;
-    }
-    .calendar-weekdays span {
-      font-size: 12px; color: var(--text3); font-weight: 500; padding: 6px 0;
-    }
-    .calendar-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
-    .cal-day {
-      aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
-      font-size: 14px; border-radius: 8px; cursor: pointer;
-      color: var(--text2); transition: all 0.15s; border: 1px solid transparent;
-    }
-    .cal-day:hover:not(.cal-day-disabled):not(.cal-day-empty) {
-      border-color: var(--accent); background: var(--accent-dim); color: var(--text);
-    }
-    .cal-day-selected {
-      background: var(--accent) !important; color: #000 !important;
-      font-weight: 600; border-color: var(--accent) !important;
-    }
-    .cal-day-today { border-color: var(--border); color: var(--text); font-weight: 500; }
-    .cal-day-disabled { color: var(--text3); opacity: 0.35; cursor: not-allowed; }
-    .cal-day-empty { cursor: default; }
-    .agendar-form-card {
-      background: var(--bg2); border: 1px solid var(--border2);
-      border-radius: 14px; padding: 28px; display: flex; flex-direction: column; gap: 14px;
-    }
-    @media (max-width: 768px) {
-      .agendar-grid { grid-template-columns: 1fr; }
-    }
+    .seg-more a { border-color: var(--border); color: var(--text); background: var(--accent-dim); transition: border-color 0.2s; }
+    .seg-more a:hover { border-color: var(--accent); }
+    .why-strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; margin-top: 36px; font-size: 14px; color: var(--text2); }
+    .why-strip span::before { content: '✓'; color: var(--green); font-weight: 700; margin-right: 8px; }
+    #trabajos .work-block:first-of-type { margin-top: 8px; }
+    #trabajos:not(.show-all) .gallery-more { display: none; }
+    .gallery-toggle-wrap { text-align: center; margin-top: 32px; }
+    .gallery-toggle { cursor: pointer; }
+    @media (min-width: 769px) { .gallery-grid-square { grid-template-columns: repeat(6, 1fr); } }
 
     /* ─── ANIMATIONS ─── */
     .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
@@ -867,9 +777,7 @@
     /* ─── RESPONSIVE ─── */
     @media (max-width: 1024px) {
       .hero h1 { font-size: 48px; }
-      .promo-price { font-size: 44px; }
       .services-grid { grid-template-columns: repeat(2, 1fr); }
-      .why-grid { grid-template-columns: repeat(2, 1fr); }
       .process-steps { grid-template-columns: repeat(2, 1fr); }
       .process-step:nth-child(2) { border-right: none; }
       .process-step:nth-child(3) { border-top: 1px solid var(--border2); }
@@ -881,8 +789,6 @@
       .hero h1 { font-size: 40px; }
       .hero-stats { gap: 24px; }
       .stat-num { font-size: 26px; }
-      .promo-inner { grid-template-columns: 1fr; gap: 40px; }
-      .kit-card { max-width: 400px; margin: 0 auto; }
       .testimonials-grid { grid-template-columns: 1fr; }
       .section-header h2 { font-size: 28px; }
       .nav-links li:not(:last-child) { display: none; }
@@ -902,12 +808,10 @@
       .btn-primary, .btn-secondary { font-size: 15px; padding: 13px 22px; width: 100%; justify-content: center; }
       .services-grid { grid-template-columns: 1fr; }
       .seg-grid { grid-template-columns: 1fr; }
-      .why-grid { grid-template-columns: 1fr; }
       .process-steps { grid-template-columns: 1fr; }
       .process-step { border-right: none; border-bottom: 1px solid var(--border2); }
       .process-step:last-child { border-bottom: none; }
       .process-step:nth-child(3), .process-step:nth-child(4) { border-top: none; }
-      .promo-price { font-size: 42px; }
       .coverage-grid { gap: 8px; }
       .coverage-pill { font-size: 13px; padding: 7px 14px; }
       .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
@@ -920,8 +824,6 @@
     }
     @media (max-width: 360px) {
       .hero h1 { font-size: 30px; }
-      .promo-price { font-size: 36px; }
-      .kit-items { grid-template-columns: 1fr; }
       .hero-stats { flex-direction: column; gap: 14px; }
     }
 
@@ -1048,9 +950,8 @@
     </a>
     <ul class="nav-links">
       <li><a href="#servicios">Servicios</a></li>
-      <li><a href="#promocion">Promoción</a></li>
-      <li><a href="#proceso">Proceso</a></li>
-      <li><a href="#agendar">Agendar</a></li>
+      <li><a href="#arma-tu-kit">Precios</a></li>
+      <li><a href="#trabajos">Trabajos</a></li>
       <li><a href="/guias.html">Guías</a></li>
       <li><a href="#cotizar">Cotizar</a></li>
       <li><a href="https://api.whatsapp.com/send?phone=56984442165&text=Hola,%20quiero%20cotizar%20cámaras%20de%20seguridad." class="nav-cta">WhatsApp</a></li>
@@ -1365,119 +1266,13 @@
         <a href="https://api.whatsapp.com/send?phone=56984442165&text=Hola,%20quiero%20cotizar%20camaras%20de%20seguridad%20para%20mi%20negocio/empresa." class="seg-cta">Cotizar para mi negocio →</a>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- SERVICIOS TÉCNICOS (compacto - 4 cards) -->
-<section>
-  <div class="container">
-    <div class="section-header fade-up">
-      <div class="tag">Nuestros Servicios</div>
-      <h2>Instalación profesional <span class="accent">llave en mano</span></h2>
-    </div>
-    <div class="services-grid">
-      <div class="service-card fade-up">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M20 12c0-4.42-3.58-8-8-8s-8 3.58-8 8 3.58 8 8 8"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
-        </div>
-        <h3>Cámaras CCTV</h3>
-        <p>HD, 4K, domo, bullet y PTZ. Interior y exterior con visión nocturna y grabación continua con acceso remoto.</p>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-        </div>
-        <h3>Control de Acceso</h3>
-        <p>Tarjetas RFID, huella digital, PIN y app móvil. Ideal para edificios, condominios y empresas.</p>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><path d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.9L15 14M3 8h12v8H3z"/></svg>
-        </div>
-        <h3>Video Portero IP</h3>
-        <p>Atiende visitas desde cualquier lugar. Visión nocturna y apertura remota desde smartphone.</p>
-      </div>
-      <div class="service-card fade-up">
-        <div class="service-icon">
-          <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-        </div>
-        <h3>DVR/NVR y Mantención</h3>
-        <p>Grabadores con almacenamiento en nube o disco. Mantención preventiva y soporte técnico continuo.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PROMOCIÓN -->
-<section id="promocion" class="promo-section">
-  <div class="container">
-    <div class="promo-inner">
-      <div class="fade-up">
-        <div class="promo-badge">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          Oferta especial
-        </div>
-        <h2>Kit 4 Cámaras con<br>instalación incluida</h2>
-        <div class="promo-price">$299.000</div>
-        <p class="promo-price-note">Precio final incluye instalación profesional en Santiago</p>
-        <ul class="kit-features">
-          <li><span class="check"></span>4 Cámaras HD Full 1080p</li>
-          <li><span class="check"></span>DVR Grabador de 4 canales</li>
-          <li><span class="check"></span>Disco duro 500GB incluido</li>
-          <li><span class="check"></span>Acceso y monitoreo desde celular</li>
-          <li><span class="check"></span>Instalación profesional y configuración</li>
-          <li><span class="check"></span>Configuración y capacitación</li>
-        </ul>
-        <p class="promo-note">* Si prefieres instalación interior con canaleta Legrand (cableado oculto y terminación premium), tiene un recargo adicional que cotizamos según metros requeridos.</p>
-        <a href="https://api.whatsapp.com/send?phone=56984442165&text=Hola,%20quiero%20este%20kit%20de%204%20camaras%20con%20instalacion.%20Estoy%20en%20[COMUNA]%20y%20es%20para%20[CASA/NEGOCIO]." class="btn-primary">
-          Quiero este Kit
-        </a>
-      </div>
-      <div class="fade-up">
-        <div class="kit-card">
-          <div class="kit-visual">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/><path d="M12 6v6l4 2"/></svg>
-          </div>
-          <div class="kit-items">
-            <div class="kit-item"><strong>4</strong>Cámaras HD</div>
-            <div class="kit-item"><strong>1</strong>DVR Grabador</div>
-            <div class="kit-item"><strong>500GB</strong>Almacenamiento</div>
-            <div class="kit-item"><strong>24/7</strong>Monitoreo</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- POR QUÉ ELEGIRNOS (reducido a 4) -->
-<section>
-  <div class="container">
-    <div class="section-header fade-up">
-      <div class="tag">Por qué elegirnos</div>
-      <h2>Seguridad electrónica con <span class="accent">atención profesional</span></h2>
-    </div>
-    <div class="why-grid">
-      <div class="why-card fade-up">
-        <div class="why-num">01</div>
-        <h3>Especialistas en CCTV</h3>
-        <p>Equipo con experiencia y formación especializada en seguridad electrónica. Equipos de marcas reconocidas con garantía.</p>
-      </div>
-      <div class="why-card fade-up">
-        <div class="why-num">02</div>
-        <h3>Instalación Rápida</h3>
-        <p>Coordinamos cada instalación según el tamaño y condiciones del proyecto, cuidando el cableado, la terminación y la configuración final.</p>
-      </div>
-      <div class="why-card fade-up">
-        <div class="why-num">03</div>
-        <h3>Precio Transparente</h3>
-        <p>Sin cobros ocultos ni sorpresas. Presupuesto cerrado antes de comenzar cualquier trabajo.</p>
-      </div>
-      <div class="why-card fade-up">
-        <div class="why-num">04</div>
-        <h3>Soporte Post-Venta</h3>
-        <p>No desaparecemos tras la instalación. Soporte técnico continuo y app para ver cámaras desde cualquier lugar.</p>
-      </div>
+    <div class="seg-more fade-up">
+      <span class="seg-more-label">También hacemos</span>
+      <a href="/cctv-condominios-edificios.html">CCTV para condominios</a>
+      <a href="/cctv-empresas-bodegas.html">CCTV para empresas y bodegas</a>
+      <a href="/mantencion-dvr-nvr.html">Mantención DVR/NVR</a>
+      <span>Control de acceso</span>
+      <span>Video portero IP</span>
     </div>
   </div>
 </section>
@@ -1511,61 +1306,11 @@
         <p>Configuramos acceso remoto en tu celular y te enseñamos a usar el sistema.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- PLANIFICAR INSTALACIÓN -->
-<section id="agendar">
-  <div class="container">
-    <div class="section-header fade-up">
-      <div class="tag">Planifica tu Instalación</div>
-      <h2>Elige una <span class="accent">fecha tentativa</span></h2>
-      <p>Selecciona el día que te acomode para tu instalación y te contactaremos para confirmar.</p>
-    </div>
-    <div class="agendar-grid fade-up">
-      <div class="calendar-card">
-        <div class="calendar-header">
-          <button class="cal-nav" onclick="changeMonth(-1)" aria-label="Mes anterior">‹</button>
-          <span class="cal-month" id="cal-month-label"></span>
-          <button class="cal-nav" onclick="changeMonth(1)" aria-label="Mes siguiente">›</button>
-        </div>
-        <div class="calendar-weekdays">
-          <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
-        </div>
-        <div class="calendar-days" id="cal-days"></div>
-      </div>
-      <div class="agendar-form-card">
-        <h3 style="font-size: 20px; margin-bottom: 6px;">Datos para agendar</h3>
-        <p style="font-size: 13px; color: var(--text3); margin-bottom: 20px;">Completa tus datos y te confirmaremos la fecha por WhatsApp.</p>
-        <div class="cform-group">
-          <label>Fecha seleccionada</label>
-          <input type="text" id="ag-fecha" placeholder="Selecciona en el calendario" readonly>
-        </div>
-        <div class="cform-group">
-          <label>Nombre</label>
-          <input type="text" id="ag-nombre" placeholder="Tu nombre">
-        </div>
-        <div class="cform-group">
-          <label>Teléfono / WhatsApp</label>
-          <input type="tel" id="ag-telefono" placeholder="+56 9 ....">
-        </div>
-        <div class="cform-group">
-          <label>Comuna</label>
-          <input type="text" id="ag-comuna" placeholder="Ej: Las Condes">
-        </div>
-        <div class="cform-group">
-          <label>Horario preferido</label>
-          <div class="cform-chips" id="ag-horario">
-            <span class="chip" onclick="selectChip(this, 'horario')">Mañana (8–12)</span>
-            <span class="chip" onclick="selectChip(this, 'horario')">Tarde (12–17)</span>
-            <span class="chip" onclick="selectChip(this, 'horario')">Cualquiera</span>
-          </div>
-        </div>
-        <button onclick="enviarAgenda()" class="btn-primary" style="width:100%; justify-content: center; font-size:16px; padding: 15px; border: none; cursor: pointer; margin-top: 8px;">
-          📅 Agendar Instalación por WhatsApp
-        </button>
-        <p style="text-align:center; font-size:12px; color: var(--text3); margin-top:10px;">La fecha es tentativa, la confirmaremos por WhatsApp.</p>
-      </div>
+    <div class="why-strip fade-up">
+      <span>Especialistas en CCTV, equipos con garantía</span>
+      <span>Presupuesto cerrado, sin cobros ocultos</span>
+      <span>Cableado prolijo y buena terminación</span>
+      <span>Soporte post-venta</span>
     </div>
   </div>
 </section>
@@ -1591,17 +1336,6 @@
       </video>
     </div>
 
-    <!-- Galería de fotos -->
-    <div class="gallery-grid fade-up">
-      <div class="gallery-item"><img src="img/thumbs/trabajo-1.jpg" data-full="img/trabajo-1.jpg.jpeg" width="600" height="1067" alt="Cámara de seguridad nocturna instalada en exterior" loading="lazy"></div>
-      <div class="gallery-item"><img src="img/thumbs/trabajo-2.jpg" data-full="img/trabajo-2.jpg.jpeg" width="600" height="1067" alt="Cámara domo instalada en techo de local comercial" loading="lazy"></div>
-      <div class="gallery-item"><img src="img/thumbs/trabajo-3.jpg" data-full="img/trabajo-3.jpg.jpeg" width="600" height="1067" alt="Cámara Hikvision domo instalada en casa" loading="lazy"></div>
-      <div class="gallery-item"><img src="img/thumbs/trabajo-4.jpg" data-full="img/trabajo-4.jpg.jpeg" width="600" height="1067" alt="Cámara de seguridad Hikvision en techo con vigas" loading="lazy"></div>
-      <div class="gallery-item"><img src="img/thumbs/trabajo-5.jpg" data-full="img/trabajo-5.jpg.jpeg" width="600" height="1067" alt="Cámara bullet exterior de día instalada en muro" loading="lazy"></div>
-      <div class="gallery-item"><img src="img/thumbs/trabajo-6.jpg" data-full="img/trabajo-6.jpg.jpeg" width="600" height="1067" alt="Cámara Hikvision ColorVu en esquina de edificio" loading="lazy"></div>
-      <div class="gallery-item"><img src="img/thumbs/trabajo-7.jpg" data-full="img/trabajo-7.jpg.jpeg" width="600" height="1067" alt="Cámara bullet con visión nocturna activa" loading="lazy"></div>
-    </div>
-
     <!-- Trabajo: Av. La Plaza, Las Condes -->
     <div class="work-block fade-up">
       <div class="work-block-title">
@@ -1619,10 +1353,28 @@
         <div class="gallery-item"><img src="img/thumbs/lascondes-4.jpg" data-full="img/lascondes-4.jpeg" width="600" height="800" alt="Instalación profesional de cámaras en Las Condes" loading="lazy"></div>
         <div class="gallery-item"><img src="img/thumbs/lascondes-5.jpg" data-full="img/lascondes-5.jpeg" width="600" height="800" alt="Cámara exterior instalada en Av. La Plaza" loading="lazy"></div>
         <div class="gallery-item"><img src="img/thumbs/lascondes-6.jpg" data-full="img/lascondes-6.jpeg" width="600" height="800" alt="Trabajo de cámaras de seguridad en Las Condes" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-7.jpg" data-full="img/lascondes-7.jpeg" width="600" height="800" alt="Cámara de vigilancia instalada en Las Condes" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-8.jpg" data-full="img/lascondes-8.jpeg" width="600" height="800" alt="Instalación CCTV en Av. La Plaza, Las Condes" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-9.jpg" data-full="img/lascondes-9.jpeg" width="600" height="800" alt="Sistema de seguridad instalado en Las Condes" loading="lazy"></div>
+        <div class="gallery-item gallery-more"><img src="img/thumbs/lascondes-7.jpg" data-full="img/lascondes-7.jpeg" width="600" height="800" alt="Cámara de vigilancia instalada en Las Condes" loading="lazy"></div>
+        <div class="gallery-item gallery-more"><img src="img/thumbs/lascondes-8.jpg" data-full="img/lascondes-8.jpeg" width="600" height="800" alt="Instalación CCTV en Av. La Plaza, Las Condes" loading="lazy"></div>
+        <div class="gallery-item gallery-more"><img src="img/thumbs/lascondes-9.jpg" data-full="img/lascondes-9.jpeg" width="600" height="800" alt="Sistema de seguridad instalado en Las Condes" loading="lazy"></div>
       </div>
+    </div>
+
+    <!-- Otros trabajos: se muestran con "Ver más trabajos" -->
+    <div class="work-block gallery-more">
+      <div class="work-block-title"><h3>Otros trabajos en Santiago</h3></div>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="img/thumbs/trabajo-1.jpg" data-full="img/trabajo-1.jpg.jpeg" width="600" height="1067" alt="Cámara de seguridad nocturna instalada en exterior" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/trabajo-2.jpg" data-full="img/trabajo-2.jpg.jpeg" width="600" height="1067" alt="Cámara domo instalada en techo de local comercial" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/trabajo-3.jpg" data-full="img/trabajo-3.jpg.jpeg" width="600" height="1067" alt="Cámara Hikvision domo instalada en casa" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/trabajo-4.jpg" data-full="img/trabajo-4.jpg.jpeg" width="600" height="1067" alt="Cámara de seguridad Hikvision en techo con vigas" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/trabajo-5.jpg" data-full="img/trabajo-5.jpg.jpeg" width="600" height="1067" alt="Cámara bullet exterior de día instalada en muro" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/trabajo-6.jpg" data-full="img/trabajo-6.jpg.jpeg" width="600" height="1067" alt="Cámara Hikvision ColorVu en esquina de edificio" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/trabajo-7.jpg" data-full="img/trabajo-7.jpg.jpeg" width="600" height="1067" alt="Cámara bullet con visión nocturna activa" loading="lazy"></div>
+      </div>
+    </div>
+
+    <div class="gallery-toggle-wrap">
+      <button type="button" class="btn-secondary gallery-toggle" onclick="document.getElementById('trabajos').classList.add('show-all'); this.parentElement.remove();">Ver más trabajos (10 fotos)</button>
     </div>
   </div>
 </section>
@@ -1677,26 +1429,6 @@
       </div>
     </div>
 
-  </div>
-</section>
-
-<!-- SERVICIOS Y GUÍAS LOCALES -->
-<section style="background: var(--bg2); border-top: 1px solid var(--border2); border-bottom: 1px solid var(--border2);">
-  <div class="container">
-    <div class="section-header fade-up">
-      <div class="tag">Servicios especializados</div>
-      <h2>Soluciones CCTV según <span class="accent">tu proyecto y comuna</span></h2>
-      <p>Información específica para administradores, empresas y clientes que buscan instalación o soporte técnico en Santiago.</p>
-    </div>
-    <div class="services-grid">
-      <a class="service-card fade-up" href="/cctv-condominios-edificios.html" style="text-decoration:none;color:inherit"><h3>CCTV para condominios y edificios</h3><p>Diseño, renovación y mantención de sistemas para accesos, estacionamientos y áreas comunes.</p></a>
-      <a class="service-card fade-up" href="/cctv-empresas-bodegas.html" style="text-decoration:none;color:inherit"><h3>CCTV para empresas y bodegas</h3><p>Videovigilancia para operaciones, accesos, cajas, patios y zonas críticas.</p></a>
-      <a class="service-card fade-up" href="/mantencion-dvr-nvr.html" style="text-decoration:none;color:inherit"><h3>Mantención de DVR y NVR</h3><p>Diagnóstico, recuperación de acceso, configuración remota y revisión de cámaras.</p></a>
-      <a class="service-card fade-up" href="/camaras-seguridad-las-condes.html" style="text-decoration:none;color:inherit"><h3>Cámaras de seguridad en Las Condes</h3><p>Casas, edificios y oficinas. Mira nuestra instalación reciente en Av. La Plaza.</p></a>
-      <a class="service-card fade-up" href="/camaras-seguridad-lo-barnechea.html" style="text-decoration:none;color:inherit"><h3>Cámaras de seguridad en Lo Barnechea</h3><p>Perímetros amplios y condominios en La Dehesa, Los Trapenses y El Arrayán.</p></a>
-      <a class="service-card fade-up" href="/camaras-seguridad-la-reina.html" style="text-decoration:none;color:inherit"><h3>Cámaras de seguridad en La Reina</h3><p>Instalación y soporte CCTV para casas, edificios, condominios y negocios.</p></a>
-      <a class="service-card fade-up" href="/camaras-seguridad-puente-alto.html" style="text-decoration:none;color:inherit"><h3>Cámaras de seguridad en Puente Alto</h3><p>Soluciones CCTV y acceso remoto para hogares, comercios y empresas.</p></a>
-    </div>
   </div>
 </section>
 
@@ -2238,92 +1970,6 @@
     });
   }, { threshold: 0.5 });
   counters.forEach(el => counterObserver.observe(el));
-
-  // ─── CALENDARIO DE INSTALACIÓN ───
-  let calDate = new Date();
-  let selectedDate = null;
-  const months = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
-
-  function renderCalendar() {
-    const year = calDate.getFullYear();
-    const month = calDate.getMonth();
-    document.getElementById('cal-month-label').textContent = months[month] + ' ' + year;
-
-    const firstDay = new Date(year, month, 1).getDay();
-    const daysInMonth = new Date(year, month + 1, 0).getDate();
-    const today = new Date();
-    today.setHours(0,0,0,0);
-
-    // Ajustar para que Lunes = 0
-    const startDay = (firstDay === 0) ? 6 : firstDay - 1;
-
-    let html = '';
-    // Celdas vacías antes del día 1
-    for (let i = 0; i < startDay; i++) {
-      html += '<div class="cal-day cal-day-empty"></div>';
-    }
-    // Días del mes
-    for (let d = 1; d <= daysInMonth; d++) {
-      const date = new Date(year, month, d);
-      const isPast = date < today;
-      const isSunday = date.getDay() === 0;
-      const isToday = date.getTime() === today.getTime();
-      const isSelected = selectedDate && date.getTime() === selectedDate.getTime();
-      let cls = 'cal-day';
-      if (isPast || isSunday) cls += ' cal-day-disabled';
-      else if (isSelected) cls += ' cal-day-selected';
-      else if (isToday) cls += ' cal-day-today';
-      html += `<div class="${cls}" data-date="${year}-${String(month+1).padStart(2,'0')}-${String(d).padStart(2,'0')}" onclick="selectCalDay(this)">${d}</div>`;
-    }
-    document.getElementById('cal-days').innerHTML = html;
-  }
-
-  function changeMonth(dir) {
-    calDate.setMonth(calDate.getMonth() + dir);
-    // No permitir meses pasados
-    const now = new Date();
-    if (calDate.getFullYear() < now.getFullYear() || (calDate.getFullYear() === now.getFullYear() && calDate.getMonth() < now.getMonth())) {
-      calDate = new Date(now.getFullYear(), now.getMonth(), 1);
-    }
-    renderCalendar();
-  }
-
-  function selectCalDay(el) {
-    if (el.classList.contains('cal-day-disabled') || el.classList.contains('cal-day-empty')) return;
-    const dateStr = el.dataset.date;
-    const parts = dateStr.split('-');
-    selectedDate = new Date(parts[0], parts[1]-1, parts[2]);
-    // Mostrar en el input con formato legible
-    const dayNum = selectedDate.getDate();
-    const monthName = months[selectedDate.getMonth()];
-    const yearNum = selectedDate.getFullYear();
-    document.getElementById('ag-fecha').value = `${dayNum} de ${monthName}, ${yearNum}`;
-    renderCalendar();
-  }
-
-  function enviarAgenda() {
-    const fecha = document.getElementById('ag-fecha').value.trim();
-    const nombre = document.getElementById('ag-nombre').value.trim();
-    const telefono = document.getElementById('ag-telefono').value.trim();
-    const comuna = document.getElementById('ag-comuna').value.trim();
-    const horario = document.querySelector('#ag-horario .chip.selected')?.textContent || 'No especificado';
-
-    if (!fecha) { alert('Por favor selecciona una fecha en el calendario.'); return; }
-    if (!nombre || !telefono) { alert('Por favor ingresa tu nombre y teléfono.'); return; }
-
-    let msg = `Hola GuardianTech! Quiero agendar mi instalación:%0A%0A`;
-    msg += `📅 *Fecha tentativa:* ${fecha}%0A`;
-    msg += `🕐 *Horario preferido:* ${horario}%0A`;
-    msg += `👤 *Nombre:* ${nombre}%0A`;
-    msg += `📱 *Teléfono:* ${telefono}%0A`;
-    msg += `📍 *Comuna:* ${comuna || 'No indicada'}%0A`;
-    msg += `%0A¿Pueden confirmarme disponibilidad para esa fecha?`;
-
-    window.open(`https://api.whatsapp.com/send?phone=56984442165&text=${msg}`, '_blank');
-  }
-
-  // Inicializar calendario
-  renderCalendar();
 </script>
 
 </body>
