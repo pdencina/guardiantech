@@ -91,7 +91,7 @@ section { padding: 64px 0; }
 /* TRABAJO REAL */
 .work { display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: start; }
 .work-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.work-photos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; border: 1px solid var(--border2); display: block; }
+.work-photos img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 10px; border: 1px solid var(--border2); display: block; }
 .work-meta { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
 .work h3 { font-size: 26px; margin-bottom: 12px; }
 .work p { color: var(--text2); font-size: 15px; margin-bottom: 14px; }
