@@ -865,6 +865,37 @@
       footer { padding-bottom:24px; }
     }
   </style>
+
+  <link rel="stylesheet" href="vendor/swiper-bundle.min.css">
+  <style>
+    /* ─── CARRUSELES (SWIPER) Y ANIMACIONES (GSAP) ─── */
+    .proj-section { padding: 72px 0 56px; background: var(--bg2); border-top: 1px solid var(--border2); border-bottom: 1px solid var(--border2); overflow: hidden; }
+    .proj-tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 26px; }
+    .proj-tab { background: var(--bg); border: 1px solid var(--border2); color: var(--text2); border-radius: 100px; padding: 9px 16px; font: 500 14px 'DM Sans', sans-serif; cursor: pointer; transition: all .2s; }
+    .proj-tab:hover { color: var(--text); border-color: var(--border); }
+    .proj-tab.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+    .proj-swiper { padding: 8px 0 46px; overflow: visible; }
+    .proj-swiper .swiper-slide { width: 300px; transition: opacity .3s; }
+    .proj-swiper .swiper-slide:not(.swiper-slide-active) { opacity: .55; }
+    .proj-item { aspect-ratio: 3 / 4; border-radius: 16px; position: relative; box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+    .proj-item:hover { transform: none; }
+    .proj-cap { position: absolute; left: 12px; right: 12px; bottom: 12px; background: rgba(9,12,16,.86); backdrop-filter: blur(8px); border: 1px solid var(--border); border-radius: 10px; padding: 9px 12px; font-size: 13px; color: var(--text2); line-height: 1.35; }
+    .proj-cap b { display: block; color: var(--accent); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; margin-bottom: 2px; }
+    .proj-hint { text-align: center; font-size: 13px; color: var(--text3); }
+    .swiper-pagination-bullet { background: var(--text3); opacity: 1; }
+    .swiper-pagination-bullet-active { background: var(--accent); width: 22px; border-radius: 6px; }
+    .swiper-button-prev, .swiper-button-next { color: var(--accent); width: 46px; height: 46px; border-radius: 50%; background: rgba(20,26,34,.9); border: 1px solid var(--border); top: 45%; }
+    .swiper-button-prev:after, .swiper-button-next:after { font-size: 18px; font-weight: 700; }
+    .testi-swiper { padding-bottom: 44px; }
+    .testi-swiper .swiper-slide { height: auto; }
+    .testi-swiper .testi-card { height: 100%; }
+    .fade-up { opacity: 1; transform: none; transition: none; }
+    @media (max-width: 768px) { .swiper-button-prev, .swiper-button-next { display: none; } .proj-swiper .swiper-slide { width: 250px; } }
+    @media (max-width: 600px) {
+      body > section#trabajos { display: block !important; padding: 40px 0 36px; }
+      .proj-tab { font-size: 13px; padding: 8px 12px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -975,6 +1006,54 @@
   </div>
 </section>
 
+
+<!-- PROYECTOS (carrusel) -->
+<section id="trabajos" class="proj-section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="tag">Proyectos reales</div>
+      <h2>Así quedan nuestras <span class="accent">instalaciones</span></h2>
+      <p>Desliza para ver trabajos terminados en villas, casas y negocios de Santiago.</p>
+    </div>
+    <div class="proj-tabs fade-up" role="tablist">
+      <button type="button" class="proj-tab active" data-proj="villa">Villa en La Florida · 16 cámaras</button>
+      <button type="button" class="proj-tab" data-proj="lascondes">Av. La Plaza, Las Condes</button>
+      <button type="button" class="proj-tab" data-proj="otros">Otros trabajos</button>
+    </div>
+    <div class="swiper proj-swiper fade-up">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-1.jpg" data-full="img/villa-la-florida-1.jpeg" width="600" height="1067" alt="Cámara sobre la calle · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Cámara sobre la calle</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-2.jpg" data-full="img/villa-la-florida-2.jpeg" width="600" height="1067" alt="Mástil en el perímetro · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Mástil en el perímetro</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-3.jpg" data-full="img/villa-la-florida-3.jpeg" width="600" height="1067" alt="Esquina con caja de conexiones · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Esquina con caja de conexiones</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-4.jpg" data-full="img/villa-la-florida-4.jpeg" width="600" height="1067" alt="Bajo el tendido aéreo · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Bajo el tendido aéreo</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-5.jpg" data-full="img/villa-la-florida-5.jpeg" width="600" height="1067" alt="Vigilando el cierre perimetral · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Vigilando el cierre perimetral</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-6.jpg" data-full="img/villa-la-florida-6.jpeg" width="600" height="1067" alt="Vista desde una cámara · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Vista desde una cámara</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-7.jpg" data-full="img/villa-la-florida-7.jpeg" width="600" height="1067" alt="Gabinete con llave · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Gabinete con llave</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-8.jpg" data-full="img/villa-la-florida-8.jpeg" width="600" height="1067" alt="DVR Hikvision y respaldo UPS · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>DVR Hikvision y respaldo UPS</span></div></div>
+        <div class="swiper-slide" data-proj="villa"><div class="gallery-item proj-item"><img src="img/thumbs/villa-la-florida-9.jpg" data-full="img/villa-la-florida-9.jpeg" width="600" height="1067" alt="Fuente de poder por canal · Villa en La Florida" loading="lazy"><span class="proj-cap"><b>Villa en La Florida</b>Fuente de poder por canal</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-1.jpg" data-full="img/lascondes-1.jpeg" width="600" height="1067" alt="Edificio del cliente · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Edificio del cliente</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-3.jpg" data-full="img/lascondes-3.jpeg" width="600" height="800" alt="Domo Hikvision · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Domo Hikvision</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-7.jpg" data-full="img/lascondes-7.jpeg" width="600" height="800" alt="Caja de registro · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Caja de registro</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-2.jpg" data-full="img/lascondes-2.jpeg" width="600" height="800" alt="Cámara interior · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Cámara interior</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-5.jpg" data-full="img/lascondes-5.jpeg" width="600" height="800" alt="Cableado ordenado · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Cableado ordenado</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-4.jpg" data-full="img/lascondes-4.jpeg" width="600" height="800" alt="Instalación terminada · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Instalación terminada</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-6.jpg" data-full="img/lascondes-6.jpeg" width="600" height="800" alt="Cobertura interior · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Cobertura interior</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-8.jpg" data-full="img/lascondes-8.jpeg" width="600" height="800" alt="Sistema CCTV · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Sistema CCTV</span></div></div>
+        <div class="swiper-slide" data-proj="lascondes"><div class="gallery-item proj-item"><img src="img/thumbs/lascondes-9.jpg" data-full="img/lascondes-9.jpeg" width="600" height="800" alt="Cámara instalada · Av. La Plaza, Las Condes" loading="lazy"><span class="proj-cap"><b>Av. La Plaza, Las Condes</b>Cámara instalada</span></div></div>
+        <div class="swiper-slide" data-proj="otros"><div class="gallery-item proj-item"><img src="img/thumbs/trabajo-6.jpg" data-full="img/trabajo-6.jpg.jpeg" width="600" height="1067" alt="ColorVu en esquina · Trabajos en Santiago" loading="lazy"><span class="proj-cap"><b>Trabajos en Santiago</b>ColorVu en esquina</span></div></div>
+        <div class="swiper-slide" data-proj="otros"><div class="gallery-item proj-item"><img src="img/thumbs/trabajo-5.jpg" data-full="img/trabajo-5.jpg.jpeg" width="600" height="1067" alt="Bullet con visión nocturna · Trabajos en Santiago" loading="lazy"><span class="proj-cap"><b>Trabajos en Santiago</b>Bullet con visión nocturna</span></div></div>
+        <div class="swiper-slide" data-proj="otros"><div class="gallery-item proj-item"><img src="img/thumbs/trabajo-2.jpg" data-full="img/trabajo-2.jpg.jpeg" width="600" height="1067" alt="Local comercial · Trabajos en Santiago" loading="lazy"><span class="proj-cap"><b>Trabajos en Santiago</b>Local comercial</span></div></div>
+        <div class="swiper-slide" data-proj="otros"><div class="gallery-item proj-item"><img src="img/thumbs/trabajo-3.jpg" data-full="img/trabajo-3.jpg.jpeg" width="600" height="1067" alt="Domo en casa · Trabajos en Santiago" loading="lazy"><span class="proj-cap"><b>Trabajos en Santiago</b>Domo en casa</span></div></div>
+        <div class="swiper-slide" data-proj="otros"><div class="gallery-item proj-item"><img src="img/thumbs/trabajo-1.jpg" data-full="img/trabajo-1.jpg.jpeg" width="600" height="1067" alt="Domo exterior · Trabajos en Santiago" loading="lazy"><span class="proj-cap"><b>Trabajos en Santiago</b>Domo exterior</span></div></div>
+        <div class="swiper-slide" data-proj="otros"><div class="gallery-item proj-item"><img src="img/thumbs/trabajo-4.jpg" data-full="img/trabajo-4.jpg.jpeg" width="600" height="1067" alt="Techo con vigas · Trabajos en Santiago" loading="lazy"><span class="proj-cap"><b>Trabajos en Santiago</b>Techo con vigas</span></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-button-next"></div>
+    </div>
+    <p class="proj-hint">Toca una foto para verla en grande</p>
+  </div>
+</section>
 
 <!-- TICKER -->
 <div class="ticker-wrap">
@@ -1166,93 +1245,6 @@
   </div>
 </section>
 
-<!-- NUESTROS TRABAJOS -->
-<section id="trabajos" style="background: var(--bg2); border-top: 1px solid var(--border2);">
-  <div class="container">
-    <div class="section-header fade-up">
-      <div class="tag">Nuestros Trabajos</div>
-      <h2>Así quedan nuestras <span class="accent">instalaciones</span></h2>
-      <p>Trabajos reales en villas, casas y negocios de Santiago. Equipos Hikvision con instalación profesional.</p>
-    </div>
-
-    <!-- Video testimonial -->
-    <div class="video-wrap fade-up">
-      <!-- OPCIÓN 1: YouTube (recomendado) - reemplaza VIDEO_ID por el ID de tu video -->
-      <!-- <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Testimonio cliente GuardianTech" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
-
-      <!-- OPCIÓN 2: MP4 directo - descomenta esto si subes el video a tu hosting -->
-      <video controls poster="img/trabajo-1.jpg.jpeg" preload="metadata">
-        <source src="img/testimonio.mp4" type="video/mp4">
-        Tu navegador no soporta video.
-      </video>
-    </div>
-
-    <!-- Trabajo: proyecto comunitario, villa en La Florida -->
-    <div class="work-block fade-up">
-      <div class="work-block-title">
-        <h3>Proyecto comunitario: 16 cámaras</h3>
-        <span class="work-block-loc">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Villa en La Florida
-        </span>
-        <a href="/camaras-seguridad-villas-juntas-de-vecinos.html" style="margin-left:auto;color:var(--accent);font-size:14px;text-decoration:none;font-family:'DM Sans',sans-serif">Ver proyecto →</a>
-      </div>
-      <div class="gallery-grid gallery-grid-square">
-        <div class="gallery-item"><img src="img/thumbs/villa-la-florida-1.jpg" data-full="img/villa-la-florida-1.jpeg" width="600" height="1067" alt="Cámara Hikvision instalada sobre la calle de una villa en La Florida" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/villa-la-florida-2.jpg" data-full="img/villa-la-florida-2.jpeg" width="600" height="1067" alt="Dos cámaras en mástil cubriendo el perímetro de la villa" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/villa-la-florida-3.jpg" data-full="img/villa-la-florida-3.jpeg" width="600" height="1067" alt="Cámaras Hikvision en esquina con caja de conexiones" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/villa-la-florida-4.jpg" data-full="img/villa-la-florida-4.jpeg" width="600" height="1067" alt="Cámara bullet exterior bajo el tendido aéreo de la villa" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/villa-la-florida-5.jpg" data-full="img/villa-la-florida-5.jpeg" width="600" height="1067" alt="Cámaras sobre el techo vigilando el cierre perimetral" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/villa-la-florida-8.jpg" data-full="img/villa-la-florida-8.jpeg" width="600" height="1067" alt="Grabador DVR Hikvision y respaldo UPS dentro del gabinete" loading="lazy"></div>
-        <div class="gallery-item gallery-more"><img src="img/thumbs/villa-la-florida-6.jpg" data-full="img/villa-la-florida-6.jpeg" width="600" height="1067" alt="Calle interior de la villa vista desde una de las cámaras" loading="lazy"></div>
-        <div class="gallery-item gallery-more"><img src="img/thumbs/villa-la-florida-7.jpg" data-full="img/villa-la-florida-7.jpeg" width="600" height="1067" alt="Gabinete rack con llave y fuente de poder del sistema comunitario" loading="lazy"></div>
-        <div class="gallery-item gallery-more"><img src="img/thumbs/villa-la-florida-9.jpg" data-full="img/villa-la-florida-9.jpeg" width="600" height="1067" alt="Fuente de poder centralizada con protección por canal para 16 cámaras" loading="lazy"></div>
-      </div>
-    </div>
-
-    <!-- Trabajo: Av. La Plaza, Las Condes -->
-    <div class="work-block fade-up">
-      <div class="work-block-title">
-        <h3>Instalación en Las Condes</h3>
-        <span class="work-block-loc">
-          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          Av. La Plaza, Las Condes
-        </span>
-        <a href="/camaras-seguridad-las-condes.html" style="margin-left:auto;color:var(--accent);font-size:14px;text-decoration:none;font-family:'DM Sans',sans-serif">Ver proyecto →</a>
-      </div>
-      <div class="gallery-grid gallery-grid-square">
-        <div class="gallery-item"><img src="img/thumbs/lascondes-1.jpg" data-full="img/lascondes-1.jpeg" width="600" height="1067" alt="Instalación de cámaras de seguridad en Av. La Plaza, Las Condes" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-2.jpg" data-full="img/lascondes-2.jpeg" width="600" height="800" alt="Cámara de seguridad instalada en Av. La Plaza, Las Condes" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-3.jpg" data-full="img/lascondes-3.jpeg" width="600" height="800" alt="Sistema CCTV instalado en Las Condes" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-4.jpg" data-full="img/lascondes-4.jpeg" width="600" height="800" alt="Instalación profesional de cámaras en Las Condes" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-5.jpg" data-full="img/lascondes-5.jpeg" width="600" height="800" alt="Cámara exterior instalada en Av. La Plaza" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/lascondes-6.jpg" data-full="img/lascondes-6.jpeg" width="600" height="800" alt="Trabajo de cámaras de seguridad en Las Condes" loading="lazy"></div>
-        <div class="gallery-item gallery-more"><img src="img/thumbs/lascondes-7.jpg" data-full="img/lascondes-7.jpeg" width="600" height="800" alt="Cámara de vigilancia instalada en Las Condes" loading="lazy"></div>
-        <div class="gallery-item gallery-more"><img src="img/thumbs/lascondes-8.jpg" data-full="img/lascondes-8.jpeg" width="600" height="800" alt="Instalación CCTV en Av. La Plaza, Las Condes" loading="lazy"></div>
-        <div class="gallery-item gallery-more"><img src="img/thumbs/lascondes-9.jpg" data-full="img/lascondes-9.jpeg" width="600" height="800" alt="Sistema de seguridad instalado en Las Condes" loading="lazy"></div>
-      </div>
-    </div>
-
-    <!-- Otros trabajos: se muestran con "Ver más trabajos" -->
-    <div class="work-block gallery-more">
-      <div class="work-block-title"><h3>Otros trabajos en Santiago</h3></div>
-      <div class="gallery-grid">
-        <div class="gallery-item"><img src="img/thumbs/trabajo-1.jpg" data-full="img/trabajo-1.jpg.jpeg" width="600" height="1067" alt="Cámara de seguridad nocturna instalada en exterior" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/trabajo-2.jpg" data-full="img/trabajo-2.jpg.jpeg" width="600" height="1067" alt="Cámara domo instalada en techo de local comercial" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/trabajo-3.jpg" data-full="img/trabajo-3.jpg.jpeg" width="600" height="1067" alt="Cámara Hikvision domo instalada en casa" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/trabajo-4.jpg" data-full="img/trabajo-4.jpg.jpeg" width="600" height="1067" alt="Cámara de seguridad Hikvision en techo con vigas" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/trabajo-5.jpg" data-full="img/trabajo-5.jpg.jpeg" width="600" height="1067" alt="Cámara bullet exterior de día instalada en muro" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/trabajo-6.jpg" data-full="img/trabajo-6.jpg.jpeg" width="600" height="1067" alt="Cámara Hikvision ColorVu en esquina de edificio" loading="lazy"></div>
-        <div class="gallery-item"><img src="img/thumbs/trabajo-7.jpg" data-full="img/trabajo-7.jpg.jpeg" width="600" height="1067" alt="Cámara bullet con visión nocturna activa" loading="lazy"></div>
-      </div>
-    </div>
-
-    <div class="gallery-toggle-wrap">
-      <button type="button" class="btn-secondary gallery-toggle" onclick="document.getElementById('trabajos').classList.add('show-all'); this.parentElement.remove();">Ver más trabajos (13 fotos)</button>
-    </div>
-  </div>
-</section>
-
 <!-- TESTIMONIOS -->
 <section>
   <div class="container">
@@ -1260,8 +1252,10 @@
       <div class="tag">Testimonios</div>
       <h2>Lo que dicen nuestros <span class="accent">clientes</span></h2>
     </div>
-    <div class="testimonials-grid">
-      <div class="testi-card fade-up">
+    <div class="swiper testi-swiper fade-up">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+      <div class="testi-card">
         <div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
         <p class="testi-text">"Excelente servicio, llegaron puntual y dejaron todo impecable. Las cámaras se ven perfectas y ya las estoy viendo desde el celular."</p>
         <div class="testi-author">
@@ -1269,7 +1263,9 @@
           <div><div class="testi-name">Marcos A.</div><div class="testi-location">Las Condes, Santiago</div></div>
         </div>
       </div>
-      <div class="testi-card fade-up">
+        </div>
+        <div class="swiper-slide">
+      <div class="testi-card">
         <div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
         <p class="testi-text">"Instalaron 8 cámaras en mi local comercial. El trabajo fue rápido, limpio y el precio fue muy conveniente."</p>
         <div class="testi-author">
@@ -1277,7 +1273,9 @@
           <div><div class="testi-name">Carolina R.</div><div class="testi-location">Providencia, Santiago</div></div>
         </div>
       </div>
-      <div class="testi-card fade-up">
+        </div>
+        <div class="swiper-slide">
+      <div class="testi-card">
         <div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
         <p class="testi-text">"Muy buena atención desde la cotización hasta la instalación. El técnico explicó todo muy bien. 100% recomendado."</p>
         <div class="testi-author">
@@ -1285,7 +1283,9 @@
           <div><div class="testi-name">Jorge P.</div><div class="testi-location">Maipú, Santiago</div></div>
         </div>
       </div>
-      <div class="testi-card fade-up">
+        </div>
+        <div class="swiper-slide">
+      <div class="testi-card">
         <div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
         <p class="testi-text">"Quedé muy conforme con el trabajo. Instalaron rápido, dejaron todo ordenado y me configuraron la app en el celular. Ahora puedo ver mi casa desde donde esté. Muy recomendable."</p>
         <div class="testi-author">
@@ -1293,7 +1293,9 @@
           <div><div class="testi-name">Rafael</div><div class="testi-location">Conchalí, Santiago</div></div>
         </div>
       </div>
-      <div class="testi-card fade-up">
+        </div>
+        <div class="swiper-slide">
+      <div class="testi-card">
         <div class="testi-stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
         <p class="testi-text">"Excelente trabajo el que hicieron en Av. La Plaza. Instalación prolija, cableado ordenado y muy profesionales de principio a fin. Las cámaras quedaron perfectas y la calidad de imagen es impecable. Totalmente recomendados."</p>
         <div class="testi-author">
@@ -1301,6 +1303,9 @@
           <div><div class="testi-name">Joaquín Jarpa</div><div class="testi-location">Av. La Plaza, Las Condes</div></div>
         </div>
       </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
     </div>
 
   </div>
@@ -1747,5 +1752,52 @@
   counters.forEach(el => counterObserver.observe(el));
 </script>
 
+
+<script src="vendor/swiper-bundle.min.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script>
+  // Carrusel de proyectos con pestañas
+  const projSlides = Array.from(document.querySelectorAll('.proj-swiper .swiper-slide'));
+  const projSwiper = new Swiper('.proj-swiper', {
+    slidesPerView: 'auto', centeredSlides: true, spaceBetween: 18, grabCursor: true,
+    effect: 'coverflow', coverflowEffect: { rotate: 0, stretch: 0, depth: 140, modifier: 1, slideShadows: false },
+    pagination: { el: '.proj-swiper .swiper-pagination', clickable: true, dynamicBullets: true },
+    navigation: { nextEl: '.proj-swiper .swiper-button-next', prevEl: '.proj-swiper .swiper-button-prev' },
+    autoplay: { delay: 3200, disableOnInteraction: false, pauseOnMouseEnter: true },
+    keyboard: { enabled: true }
+  });
+  function showProject(key) {
+    projSwiper.removeAllSlides();
+    projSwiper.appendSlide(projSlides.filter(s => s.dataset.proj === key));
+    projSwiper.slideTo(1, 0);
+    document.querySelectorAll('.proj-tab').forEach(t => t.classList.toggle('active', t.dataset.proj === key));
+  }
+  document.querySelectorAll('.proj-tab').forEach(t => t.addEventListener('click', () => showProject(t.dataset.proj)));
+  showProject('villa');
+
+  // Carrusel de testimonios
+  new Swiper('.testi-swiper', {
+    slidesPerView: 1, spaceBetween: 20, grabCursor: true,
+    autoplay: { delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true },
+    pagination: { el: '.testi-swiper .swiper-pagination', clickable: true },
+    breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+  });
+
+  // Animaciones (se omiten si el usuario prefiere menos movimiento)
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.from('.hero .tag, .hero h1, .hero-content > p, .hero-btns, .hero .hero-mail', { y: 34, opacity: 0, duration: .9, stagger: .12, ease: 'power3.out' });
+    gsap.from('.hero-visual', { x: 70, opacity: 0, duration: 1.2, delay: .25, ease: 'power3.out' });
+    gsap.from('.hv-card', { opacity: 0, duration: .6, stagger: .3, delay: 1 });
+    gsap.set('.hv-main img', { scale: 1.15 });
+    gsap.fromTo('.hv-main img', { yPercent: -6 }, { yPercent: 6, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.set('.fade-up', { opacity: 0, y: 42 });
+    ScrollTrigger.batch('.fade-up', {
+      start: 'top 88%', once: true,
+      onEnter: batch => gsap.to(batch, { opacity: 1, y: 0, duration: .8, stagger: .12, ease: 'power3.out', overwrite: true })
+    });
+  }
+</script>
 </body>
 </html>
