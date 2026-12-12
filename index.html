@@ -818,6 +818,13 @@
     }
 
 
+    /* ─── EMPRESAS ─── */
+    .biz-grid { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 760px) { .biz-grid { grid-template-columns: 1fr; } }
+    .biz-num { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; color: var(--accent); margin-bottom: 10px; }
+    .biz-sectors { margin-top: 44px; text-align: center; }
+    .biz-sectors-label { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--text3); margin-bottom: 14px; }
+    .biz-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 36px; }
     /* ─── MOBILE CONVERSION FLOW ─── */
     .mobile-fast { display: none; }
     .mobile-fast-card {
@@ -923,6 +930,7 @@
     </a>
     <ul class="nav-links">
       <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#empresas">Empresas</a></li>
       <li><a href="#trabajos">Trabajos</a></li>
       <li><a href="/guias.html">Guías</a></li>
       <li><a href="#cotizar">Cotizar</a></li>
@@ -936,6 +944,7 @@
 
 <div class="nav-mobile-menu" id="mobile-menu">
   <a href="#mobile-servicios" onclick="closeMenu()">Qué hacemos</a>
+  <a href="#mobile-empresas" onclick="closeMenu()">Empresas</a>
   <a href="#mobile-casos" onclick="closeMenu()">Trabajos recientes</a>
   <a href="/guias.html" onclick="closeMenu()">Guías</a>
   <a href="tel:+56984442165" onclick="closeMenu()">Llamar</a>
@@ -1097,6 +1106,16 @@
       </div>
     </div>
 
+    <div id="mobile-empresas" class="mobile-fast-kicker" style="margin-top:30px">Empresas y sucursales</div>
+    <div class="mobile-fast-card">
+      <h3>Instalación y mantención para empresas</h3>
+      <p>Nuevas aperturas, renovación de sistemas y planes de mantención recurrentes con informe técnico por visita, en Santiago y regiones.</p>
+      <div class="mobile-proof">
+        <span>Estaciones de servicio</span><span>Lubricentros</span><span>Clínicas</span><span>Retail</span><span>Bodegas</span>
+      </div>
+      <a href="/mantencion-cctv-empresas.html" class="mobile-case-link">Ver planes de mantención →</a>
+    </div>
+
     <div id="mobile-casos" class="mobile-fast-kicker" style="margin-top:30px">Proyecto comunitario</div>
     <div class="mobile-fast-card">
       <div class="mobile-case-meta">VILLA LA ALBORADA · LA FLORIDA</div>
@@ -1200,9 +1219,44 @@
       <a href="/cctv-condominios-edificios.html">CCTV para condominios</a>
       <a href="/cctv-empresas-bodegas.html">CCTV para empresas y bodegas</a>
       <a href="/mantencion-dvr-nvr.html">Mantención DVR/NVR</a>
+      <a href="/mantencion-cctv-empresas.html">Mantención para empresas</a>
       <a href="/camaras-seguridad-villas-juntas-de-vecinos.html">Cámaras comunitarias para juntas de vecinos</a>
       <span>Control de acceso</span>
       <span>Video portero IP</span>
+    </div>
+  </div>
+</section>
+
+<!-- EMPRESAS -->
+<section id="empresas">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="tag">Empresas y redes de sucursales</div>
+      <h2>Instalación y mantención de CCTV <span class="accent">para empresas</span></h2>
+      <p>Trabajamos con empresas de uno o muchos locales, en Santiago y regiones: nuevas aperturas, renovación de sistemas y planes de mantención recurrentes con informe técnico.</p>
+    </div>
+    <div class="services-grid biz-grid">
+      <div class="service-card fade-up"><div class="biz-num">01</div><h3>Nuevas aperturas</h3><p>Instalamos cámaras, grabador y cableado en locales nuevos según el estándar de la empresa, y entregamos el sistema funcionando y documentado.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">02</div><h3>Renovación de sistemas</h3><p>Cambiamos cámaras y grabadores antiguos por equipos actuales, por etapas y coordinando con cada local para no detener la operación.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">03</div><h3>Mantención preventiva recurrente</h3><p>Visitas mensuales, trimestrales o semestrales: limpieza y revisión de cámaras, discos, fuentes, grabación y acceso remoto, con informe por visita.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">04</div><h3>Mantención correctiva y soporte</h3><p>Atención de fallas en cámaras, grabadores, discos y fuentes, también en sistemas que instaló otra empresa, con un contacto directo para cada caso.</p></div>
+    </div>
+    <div class="biz-sectors fade-up">
+      <div class="biz-sectors-label">Rubros que atendemos</div>
+      <div class="coverage-grid">
+        <span class="coverage-pill">Estaciones de servicio</span>
+        <span class="coverage-pill">Lubricentros y talleres</span>
+        <span class="coverage-pill">Clínicas y centros médicos</span>
+        <span class="coverage-pill">Retail y locales comerciales</span>
+        <span class="coverage-pill">Bodegas y centros de distribución</span>
+        <span class="coverage-pill">Oficinas</span>
+        <a class="coverage-pill coverage-pill-link" href="/cctv-condominios-edificios.html">Condominios y edificios</a>
+        <a class="coverage-pill coverage-pill-link" href="/camaras-seguridad-villas-juntas-de-vecinos.html">Juntas de vecinos</a>
+      </div>
+    </div>
+    <div class="biz-cta fade-up">
+      <a href="/mantencion-cctv-empresas.html" class="btn-primary">Ver planes de mantención</a>
+      <a href="mailto:contacto@guardiantech.cl?subject=Propuesta%20de%20servicios%20CCTV%20para%20empresa" class="btn-secondary">Pedir propuesta para mi empresa</a>
     </div>
   </div>
 </section>
@@ -1528,6 +1582,7 @@
           <li><a href="/cctv-condominios-edificios.html">CCTV Condominios</a></li>
           <li><a href="/cctv-empresas-bodegas.html">CCTV Empresas</a></li>
           <li><a href="/mantencion-dvr-nvr.html">Mantención DVR/NVR</a></li>
+          <li><a href="/mantencion-cctv-empresas.html">Mantención para empresas</a></li>
           <li><a href="/camaras-seguridad-villas-juntas-de-vecinos.html">Cámaras comunitarias</a></li>
           <li><a href="#servicios">Control de Acceso</a></li>
         </ul>
