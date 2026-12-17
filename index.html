@@ -835,6 +835,17 @@
     .mobile-fast h2 { font-size: 27px; line-height: 1.12; margin-bottom: 12px; }
     .mobile-fast h3 { font-size: 18px; margin-bottom: 7px; }
     .mobile-fast p { color: var(--text2); font-size: 14px; line-height: 1.55; }
+    .home-video { display: grid; grid-template-columns: 340px 1fr; gap: 48px; align-items: center; max-width: 980px; margin: 0 auto; }
+    .home-video-frame { aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; border: 1px solid var(--border2); background: #000; box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+    .home-video-frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .home-video h2 { margin: 12px 0 14px; }
+    .home-video p { color: var(--text2); font-size: 15px; line-height: 1.65; margin-bottom: 18px; }
+    .home-video-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .home-video-chips span { font-size: 12px; color: var(--text2); border: 1px solid var(--border2); border-radius: 100px; padding: 6px 12px; }
+    .home-video-link { color: var(--accent); text-decoration: none; font-weight: 500; }
+    @media (max-width: 860px) { .home-video { grid-template-columns: 1fr; gap: 28px; } .home-video-frame { max-width: 340px; width: 100%; margin: 0 auto; } }
+    .mobile-video { aspect-ratio: 9 / 16; border-radius: 12px; overflow: hidden; border: 1px solid var(--border2); background: #000; margin-top: 14px; }
+    .mobile-video video { width: 100%; height: 100%; object-fit: cover; display: block; }
     .mobile-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 14px; }
     .mobile-photos .gallery-item { aspect-ratio: 1; border-radius: 8px; }
     .mobile-quote {
@@ -903,6 +914,7 @@
       .proj-tab { font-size: 13px; padding: 8px 12px; }
     }
   </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Testimonio Villa La Alborada: proyecto de 17 cámaras comunitarias", "description": "La presidenta de la junta de vecinos de la Villa La Alborada, en La Florida, cuenta su experiencia con el proyecto de 17 cámaras de seguridad instalado por GuardianTech.", "thumbnailUrl": "https://www.guardiantech.cl/img/testimonio-villa-la-alborada-poster.jpg", "contentUrl": "https://www.guardiantech.cl/video/testimonio-villa-la-alborada.mp4", "uploadDate": "2026-12-16", "duration": "PT53S", "publisher": {"@type": "Organization", "name": "GuardianTech Seguridad", "logo": {"@type": "ImageObject", "url": "https://www.guardiantech.cl/icon-512.png"}}}</script>
 </head>
 <body>
 
@@ -1078,6 +1090,22 @@
   </div>
 </section>
 
+<!-- TESTIMONIO EN VIDEO -->
+<section id="testimonio-video">
+  <div class="container">
+    <div class="home-video fade-up">
+      <div class="home-video-frame"><video controls playsinline preload="none" poster="img/testimonio-villa-la-alborada-poster.jpg" width="720" height="1280"><source src="video/testimonio-villa-la-alborada.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video></div>
+      <div>
+        <div class="tag">Testimonio en video</div>
+        <h2>La presidenta de la junta <span class="accent">cuenta el proyecto</span></h2>
+        <p>La Sra. Rosa, presidenta de la junta de vecinos de la Villa La Alborada, en La Florida, cuenta su experiencia con el proyecto de 17 cámaras. En el video también se ven el gabinete técnico, con su techo contra la lluvia y el policarbonato contra el riego, y varias de las cámaras instaladas.</p>
+        <div class="home-video-chips"><span>Testimonio real</span><span>17 cámaras</span><span>La Florida</span></div>
+        <a href="/camaras-seguridad-villas-juntas-de-vecinos.html" class="home-video-link">Ver el proyecto completo →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- TICKER -->
 <div class="ticker-wrap">
   <div class="ticker">
@@ -1134,7 +1162,8 @@
     <div class="mobile-fast-card">
       <div class="mobile-case-meta">VILLA LA ALBORADA · LA FLORIDA</div>
       <h3>17 cámaras en pasajes y perímetro</h3>
-      <p>La junta de vecinos de la Villa La Alborada se adjudicó un proyecto de seguridad en la municipalidad y nos eligió para ejecutarlo.</p>
+      <p>La junta de vecinos de la Villa La Alborada se adjudicó un proyecto de seguridad en la municipalidad y nos eligió para ejecutarlo. Mira el testimonio de la Sra. Rosa, presidenta de la junta:</p>
+      <div class="mobile-video"><video controls playsinline preload="none" poster="img/testimonio-villa-la-alborada-poster.jpg" width="720" height="1280"><source src="video/testimonio-villa-la-alborada.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video></div>
       <div class="mobile-photos">
         <div class="gallery-item"><img src="img/thumbs/villa-la-florida-1.jpg" data-full="img/villa-la-florida-1.jpeg" width="600" height="1067" alt="Cámara Hikvision instalada sobre la calle de la Villa La Alborada, en La Florida" loading="lazy"></div>
         <div class="gallery-item"><img src="img/thumbs/villa-la-florida-2.jpg" data-full="img/villa-la-florida-2.jpeg" width="600" height="1067" alt="Dos cámaras en mástil cubriendo el perímetro de la villa" loading="lazy"></div>
