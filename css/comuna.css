@@ -211,3 +211,14 @@ footer ul { list-style: none; display: grid; gap: 6px; }
   .price-box { padding: 28px 22px; }
   .price { font-size: 44px; }
 }
+
+/* Testimonio en video */
+.video-testi { display: grid; grid-template-columns: 340px 1fr; gap: 40px; align-items: center; }
+.video-frame { aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; border: 1px solid var(--border2); background: #000; }
+.video-frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.video-testi h2 { margin: 10px 0 12px; }
+.video-testi p { color: var(--text2); font-size: 15px; margin-bottom: 14px; }
+@media (max-width: 760px) {
+  .video-testi { grid-template-columns: 1fr; gap: 24px; }
+  .video-frame { max-width: 340px; width: 100%; margin: 0 auto; }
+}
