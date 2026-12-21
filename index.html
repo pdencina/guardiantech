@@ -843,7 +843,9 @@
     .home-video-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
     .home-video-chips span { font-size: 12px; color: var(--text2); border: 1px solid var(--border2); border-radius: 100px; padding: 6px 12px; }
     .home-video-link { color: var(--accent); text-decoration: none; font-weight: 500; }
-    @media (max-width: 860px) { .home-video { grid-template-columns: 1fr; gap: 28px; } .home-video-frame { max-width: 340px; width: 100%; margin: 0 auto; } }
+    .home-video-rev { grid-template-columns: 1fr 340px; margin-top: 72px; }
+    .home-video-rev .home-video-frame { order: 2; }
+    @media (max-width: 860px) { .home-video { grid-template-columns: 1fr; gap: 28px; } .home-video-frame { max-width: 340px; width: 100%; margin: 0 auto; } .home-video-rev .home-video-frame { order: 0; } }
     .mobile-video { aspect-ratio: 9 / 16; border-radius: 12px; overflow: hidden; border: 1px solid var(--border2); background: #000; margin-top: 14px; }
     .mobile-video video { width: 100%; height: 100%; object-fit: cover; display: block; }
     .mobile-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 14px; }
@@ -915,6 +917,7 @@
     }
   </style>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Testimonio Villa La Alborada: proyecto de 17 cámaras comunitarias", "description": "La presidenta de la junta de vecinos de la Villa La Alborada, en La Florida, cuenta su experiencia con el proyecto de 17 cámaras de seguridad instalado por GuardianTech.", "thumbnailUrl": "https://www.guardiantech.cl/img/testimonio-villa-la-alborada-poster.jpg", "contentUrl": "https://www.guardiantech.cl/video/testimonio-villa-la-alborada.mp4", "uploadDate": "2026-12-16", "duration": "PT53S", "publisher": {"@type": "Organization", "name": "GuardianTech Seguridad", "logo": {"@type": "ImageObject", "url": "https://www.guardiantech.cl/icon-512.png"}}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Testimonio de Rafael: cámaras de seguridad en su casa en Conchalí", "description": "Rafael, cliente de GuardianTech en Conchalí, cuenta su experiencia con la instalación de cámaras de seguridad en su casa.", "thumbnailUrl": "https://www.guardiantech.cl/img/testimonio-rafael-conchali-poster.jpg", "contentUrl": "https://www.guardiantech.cl/video/testimonio-rafael-conchali.mp4", "uploadDate": "2026-12-17", "duration": "PT31S", "publisher": {"@type": "Organization", "name": "GuardianTech Seguridad", "logo": {"@type": "ImageObject", "url": "https://www.guardiantech.cl/icon-512.png"}}}</script>
 </head>
 <body>
 
@@ -1106,6 +1109,17 @@
         <a href="/testimonios.html" class="home-video-link" style="margin-left:22px">Ver todos los testimonios →</a>
       </div>
     </div>
+    <div class="home-video home-video-rev fade-up">
+      <div class="home-video-frame"><video controls playsinline preload="none" poster="img/testimonio-rafael-conchali-poster.jpg" width="720" height="1280"><source src="video/testimonio-rafael-conchali.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video></div>
+      <div>
+        <div class="tag">Testimonio en video</div>
+        <h2>Rafael, de Conchalí, <span class="accent">cuenta su experiencia</span></h2>
+        <p>Instalamos cámaras de seguridad en la casa de Rafael, en Conchalí, y le dejamos todo configurado para verlas desde el celular. En este video cuenta cómo le fue con nosotros.</p>
+        <div class="home-video-chips"><span>Testimonio real</span><span>Cámaras en casa</span><span>Conchalí</span></div>
+        <a href="#cotizar" class="home-video-link">Cotizar cámaras para mi casa →</a>
+        <a href="/testimonios.html" class="home-video-link" style="margin-left:22px">Ver todos los testimonios →</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1176,6 +1190,15 @@
         <span>17 cámaras</span><span>+1.200 m de cable</span><span>Respaldo UPS</span>
       </div>
       <a href="/camaras-seguridad-villas-juntas-de-vecinos.html" class="mobile-case-link">¿Tu villa tiene un proyecto? Míralo aquí →</a>
+    </div>
+
+    <div class="mobile-fast-kicker" style="margin-top:30px">Cliente residencial</div>
+    <div class="mobile-fast-card">
+      <div class="mobile-case-meta">CONCHALÍ · CÁMARAS EN CASA</div>
+      <h3>Rafael cuenta su experiencia</h3>
+      <p>Instalamos cámaras en su casa y le dejamos todo configurado para verlas desde el celular. Mira lo que cuenta Rafael:</p>
+      <div class="mobile-video"><video controls playsinline preload="none" poster="img/testimonio-rafael-conchali-poster.jpg" width="720" height="1280"><source src="video/testimonio-rafael-conchali.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video></div>
+      <a href="/testimonios.html" class="mobile-case-link">Ver todos los testimonios →</a>
     </div>
 
     <div class="mobile-fast-kicker" style="margin-top:30px">Trabajo reciente</div>
