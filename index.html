@@ -53,7 +53,6 @@
       "addressCountry": "CL"
     },
     "areaServed": ["Santiago", "Peñalolén", "Huechuraba", "Puente Alto", "Las Condes", "Providencia", "Ñuñoa", "Maipú", "La Florida", "Vitacura", "Pudahuel", "San Bernardo", "La Reina", "Lo Barnechea", "Quilicura", "San Miguel"],
-    "priceRange": "$",
     "openingHours": "Mo-Sa 08:00-19:00",
     "serviceType": ["Instalación de cámaras de seguridad", "CCTV para condominios y edificios", "CCTV para empresas y bodegas", "Mantención de DVR y NVR", "Control de acceso", "Video portero IP"],
     "knowsAbout": ["Hikvision", "Dahua", "CCTV", "DVR", "NVR", "cámaras IP", "seguridad electrónica", "control de acceso"],
@@ -843,6 +842,9 @@
     .home-video-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
     .home-video-chips span { font-size: 12px; color: var(--text2); border: 1px solid var(--border2); border-radius: 100px; padding: 6px 12px; }
     .home-video-link { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .jobs-grid { grid-template-columns: repeat(3, 1fr); }
+    #instalaciones .section-header p { max-width: 560px; }
+    @media (max-width: 960px) { .jobs-grid { grid-template-columns: repeat(2, 1fr); } }
     .home-video-rev { grid-template-columns: 1fr 340px; margin-top: 72px; }
     .home-video-rev .home-video-frame { order: 2; }
     @media (max-width: 860px) { .home-video { grid-template-columns: 1fr; gap: 28px; } .home-video-frame { max-width: 340px; width: 100%; margin: 0 auto; } .home-video-rev .home-video-frame { order: 0; } }
@@ -1005,7 +1007,7 @@
         Atención en Santiago y Región Metropolitana · Lun–Sáb 8:00–19:00
       </div>
       <div class="hero-stats">
-        <div class="stat-item"><div class="stat-num">CCTV</div><div class="stat-label">Instalación y mantención</div></div>
+        <div class="stat-item"><div class="stat-num">+60</div><div class="stat-label">Instalaciones en 2026</div></div>
         <div class="stat-item"><div class="stat-num">Hikvision</div><div class="stat-label">Equipos y configuración</div></div>
         <div class="stat-item"><div class="stat-num">Dahua</div><div class="stat-label">DVR/NVR y acceso remoto</div></div>
         <div class="stat-item"><div class="stat-num">RM</div><div class="stat-label">Cobertura en Santiago</div></div>
@@ -1123,6 +1125,29 @@
   </div>
 </section>
 
+<!-- INSTALACIONES Y REPARACIONES -->
+<section id="instalaciones">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="tag">Instalaciones y reparaciones</div>
+      <h2>Más de 60 instalaciones en 2026 <span class="accent">en la Región Metropolitana</span></h2>
+      <p>Trabajamos en distintas comunas de Santiago. También reparamos cámaras y grabadores que instaló otra empresa.</p>
+    </div>
+    <div class="services-grid jobs-grid">
+      <div class="service-card fade-up"><div class="biz-num">INSTALAMOS</div><h3>Almacenes y minimarkets</h3><p>Cámaras en la caja, los pasillos y la entrada, para que veas tu local desde el celular aunque no estés.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">INSTALAMOS</div><h3>Bodegas</h3><p>Cobertura de accesos, portones, zona de carga y pasillos, con grabación día y noche.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">INSTALAMOS</div><h3>Casas y villas</h3><p>Portón, antejardín, patio y pasajes, con visión nocturna y la app configurada.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">REPARAMOS</div><h3>Las cámaras no graban</h3><p>Revisamos el disco, la configuración, la fecha y la hora del grabador, y lo dejamos grabando.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">REPARAMOS</div><h3>Cámara sin imagen</h3><p>Buscamos la falla en la cámara, el cable, los conectores o la fuente de poder.</p></div>
+      <div class="service-card fade-up"><div class="biz-num">REPARAMOS</div><h3>Sin clave o sin acceso en el celular</h3><p>Recuperamos el acceso cuando el equipo lo permite y volvemos a configurar la app.</p></div>
+    </div>
+    <div class="biz-cta fade-up">
+      <a href="https://api.whatsapp.com/send?phone=56984442165&text=Hola,%20quiero%20cotizar%20una%20instalaci%C3%B3n%20o%20reparaci%C3%B3n%20de%20c%C3%A1maras." class="btn-primary">Cotizar por WhatsApp</a>
+      <a href="mailto:contacto@guardiantech.cl?subject=Cotizaci%C3%B3n%20instalaci%C3%B3n%20o%20reparaci%C3%B3n%20de%20c%C3%A1maras" class="btn-secondary">Cotizar por correo</a>
+    </div>
+  </div>
+</section>
+
 <!-- TICKER -->
 <div class="ticker-wrap">
   <div class="ticker">
@@ -1173,6 +1198,14 @@
         <span>Estaciones de servicio</span><span>Lubricentros</span><span>Clínicas</span><span>Retail</span><span>Bodegas</span>
       </div>
       <a href="/mantencion-cctv-empresas.html" class="mobile-case-link">Ver planes de mantención →</a>
+    </div>
+
+    <div class="mobile-fast-kicker" style="margin-top:30px">Instalaciones y reparaciones</div>
+    <div class="mobile-fast-card">
+      <h3>Más de 60 instalaciones en 2026 en la Región Metropolitana</h3>
+      <p><strong>Instalamos</strong> en casas, villas, almacenes, minimarkets y bodegas.</p>
+      <p style="margin-top:8px"><strong>Reparamos</strong> cámaras sin imagen, grabadores que no graban y equipos sin clave o sin acceso desde el celular.</p>
+      <a href="/mantencion-dvr-nvr.html" class="mobile-case-link">Ver reparación y mantención →</a>
     </div>
 
     <div id="mobile-casos" class="mobile-fast-kicker" style="margin-top:30px">Proyecto comunitario</div>
