@@ -843,6 +843,18 @@
     .home-video-chips span { font-size: 12px; color: var(--text2); border: 1px solid var(--border2); border-radius: 100px; padding: 6px 12px; }
     .home-video-link { color: var(--accent); text-decoration: none; font-weight: 500; }
     .jobs-grid { grid-template-columns: repeat(3, 1fr); }
+    /* Título animado: el número cuenta hasta 60 y luego brilla */
+    .count-num { display: inline-block; min-width: 2ch; text-align: center; font-variant-numeric: tabular-nums; color: var(--accent); }
+    .count-title .count-num { font-size: 1.7em; line-height: .9; vertical-align: -.08em; margin: 0 .06em; text-shadow: 0 0 26px rgba(0,201,255,.45); }
+    .count-title.counted .count-num { animation: count-pop .55s ease-out, count-glow 2.8s ease-in-out .55s infinite; }
+    .count-title .accent { background: linear-gradient(100deg, #00c9ff 35%, #e8fbff 50%, #00c9ff 65%) 100% 0 / 250% 100%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; animation: count-shine 4.5s linear infinite; }
+    .count-title::after { content: ""; display: block; height: 3px; width: 180px; max-width: 60%; margin: 16px auto 0; border-radius: 3px; background: linear-gradient(90deg, transparent, var(--accent), transparent); transform: scaleX(0); transition: transform 1s ease .2s; }
+    .count-title.counted::after { transform: scaleX(1); }
+    .mobile-fast-card .count-title::after { margin: 12px 0 14px; background: linear-gradient(90deg, var(--accent), transparent); transform-origin: left; }
+    @keyframes count-pop { 0% { transform: scale(1); } 45% { transform: scale(1.22); } 100% { transform: scale(1); } }
+    @keyframes count-glow { 0%,100% { text-shadow: 0 0 18px rgba(0,201,255,.35); } 50% { text-shadow: 0 0 38px rgba(0,201,255,.85); } }
+    @keyframes count-shine { 0% { background-position: 100% 0; } 60%,100% { background-position: 0 0; } }
+    @media (prefers-reduced-motion: reduce) { .count-title .count-num, .count-title .accent { animation: none !important; } .count-title::after { transition: none; } }
     #instalaciones .section-header p { max-width: 560px; }
     @media (max-width: 960px) { .jobs-grid { grid-template-columns: repeat(2, 1fr); } }
     .home-video-rev { grid-template-columns: 1fr 340px; margin-top: 72px; }
@@ -1007,7 +1019,7 @@
         Atención en Santiago y Región Metropolitana · Lun–Sáb 8:00–19:00
       </div>
       <div class="hero-stats">
-        <div class="stat-item"><div class="stat-num">+60</div><div class="stat-label">Instalaciones en 2026</div></div>
+        <div class="stat-item"><div class="stat-num">+<span class="count-num" data-count="60" style="min-width:0">60</span></div><div class="stat-label">Instalaciones en 2026</div></div>
         <div class="stat-item"><div class="stat-num">Hikvision</div><div class="stat-label">Equipos y configuración</div></div>
         <div class="stat-item"><div class="stat-num">Dahua</div><div class="stat-label">DVR/NVR y acceso remoto</div></div>
         <div class="stat-item"><div class="stat-num">RM</div><div class="stat-label">Cobertura en Santiago</div></div>
@@ -1130,7 +1142,7 @@
   <div class="container">
     <div class="section-header fade-up">
       <div class="tag">Instalaciones y reparaciones</div>
-      <h2>Más de 60 instalaciones en 2026 <span class="accent">en la Región Metropolitana</span></h2>
+      <h2 class="count-title">Más de <span class="count-num" data-count="60">60</span> instalaciones en 2026 <span class="accent">en la Región Metropolitana</span></h2>
       <p>Trabajamos en distintas comunas de Santiago. También reparamos cámaras y grabadores que instaló otra empresa.</p>
     </div>
     <div class="services-grid jobs-grid">
@@ -1202,7 +1214,7 @@
 
     <div class="mobile-fast-kicker" style="margin-top:30px">Instalaciones y reparaciones</div>
     <div class="mobile-fast-card">
-      <h3>Más de 60 instalaciones en 2026 en la Región Metropolitana</h3>
+      <h3 class="count-title">Más de <span class="count-num" data-count="60">60</span> instalaciones en 2026 <span class="accent">en la Región Metropolitana</span></h3>
       <p><strong>Instalamos</strong> en casas, villas, almacenes, minimarkets y bodegas.</p>
       <p style="margin-top:8px"><strong>Reparamos</strong> cámaras sin imagen, grabadores que no graban y equipos sin clave o sin acceso desde el celular.</p>
       <a href="/mantencion-dvr-nvr.html" class="mobile-case-link">Ver reparación y mantención →</a>
@@ -1919,6 +1931,29 @@
     });
   }, { threshold: 0.5 });
   counters.forEach(el => counterObserver.observe(el));
+
+  // Número de instalaciones: cuenta de 0 a 60 al aparecer en pantalla
+  const countDone = el => { const t = el.closest('.count-title'); if (t) t.classList.add('counted'); };
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('[data-count]').forEach(countDone);
+  } else {
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach(({ isIntersecting, target: el }) => {
+        if (!isIntersecting) return;
+        countObserver.unobserve(el);
+        const total = Number(el.dataset.count), duration = 1800;
+        let start;
+        const tick = now => {
+          start = start || now;
+          const t = Math.min((now - start) / duration, 1);
+          el.textContent = Math.round(total * (1 - Math.pow(1 - t, 3)));
+          if (t < 1) requestAnimationFrame(tick); else countDone(el);
+        };
+        requestAnimationFrame(tick);
+      });
+    }, { rootMargin: '0px 0px -70px 0px' });
+    document.querySelectorAll('[data-count]').forEach(el => countObserver.observe(el));
+  }
 </script>
 
 
