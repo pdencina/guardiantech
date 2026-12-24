@@ -824,6 +824,11 @@
     .biz-sectors { margin-top: 44px; text-align: center; }
     .biz-sectors-label { font-size: 12px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: var(--text3); margin-bottom: 14px; }
     .biz-cta { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 36px; }
+    /* ─── GRANDES TIENDAS ─── */
+    .retail-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .retail-item .gallery-item { aspect-ratio: 4 / 5; border-radius: 14px; }
+    .retail-item figcaption { margin-top: 12px; font-size: 15px; font-weight: 500; color: var(--text); }
+    @media (max-width: 960px) { .retail-grid { grid-template-columns: repeat(2, 1fr); } }
     /* ─── MOBILE CONVERSION FLOW ─── */
     .mobile-fast { display: none; }
     .mobile-fast-card {
@@ -1212,6 +1217,18 @@
       <a href="/mantencion-cctv-empresas.html" class="mobile-case-link">Ver planes de mantención →</a>
     </div>
 
+    <div class="mobile-fast-kicker" style="margin-top:30px">Grandes tiendas y retail</div>
+    <div class="mobile-fast-card">
+      <h3>¿Cuántas cámaras de tu tienda están grabando hoy?</h3>
+      <p>Instalamos desde cero, ampliamos y mantenemos. También resolvemos la tubería, las bajadas desde cielos altos y el cableado interior.</p>
+      <div class="mobile-photos">
+        <div class="gallery-item"><img src="img/thumbs/retail-caja-metalica-flexible.jpg" data-full="img/retail/caja-metalica-flexible.jpg" width="600" height="750" alt="Cámara domo en caja metálica con tubo flexible" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/retail-bajada-tubo-negro.jpg" data-full="img/retail/bajada-tubo-negro.jpg" width="600" height="750" alt="Cámara en bajada de tubo negro" loading="lazy"></div>
+        <div class="gallery-item"><img src="img/thumbs/retail-ptz-hikvision.jpg" data-full="img/retail/ptz-hikvision.jpg" width="600" height="750" alt="Cámara motorizada PTZ Hikvision en el cielo de una tienda" loading="lazy"></div>
+      </div>
+      <a href="/cctv-grandes-tiendas-retail.html" class="mobile-case-link">Ver soluciones para tiendas →</a>
+    </div>
+
     <div class="mobile-fast-kicker" style="margin-top:30px">Instalaciones y reparaciones</div>
     <div class="mobile-fast-card">
       <h3 class="count-title">Más de <span class="count-num" data-count="60">60</span> instalaciones en 2026 <span class="accent">en la Región Metropolitana</span></h3>
@@ -1332,6 +1349,7 @@
       <span class="seg-more-label">También hacemos</span>
       <a href="/cctv-condominios-edificios.html">CCTV para condominios</a>
       <a href="/cctv-empresas-bodegas.html">CCTV para empresas y bodegas</a>
+      <a href="/cctv-grandes-tiendas-retail.html">Cámaras para grandes tiendas</a>
       <a href="/mantencion-dvr-nvr.html">Mantención DVR/NVR</a>
       <a href="/mantencion-cctv-empresas.html">Mantención para empresas</a>
       <a href="/camaras-seguridad-villas-juntas-de-vecinos.html">Cámaras comunitarias para juntas de vecinos</a>
@@ -1361,7 +1379,7 @@
         <span class="coverage-pill">Estaciones de servicio</span>
         <span class="coverage-pill">Lubricentros y talleres</span>
         <span class="coverage-pill">Clínicas y centros médicos</span>
-        <span class="coverage-pill">Retail y locales comerciales</span>
+        <a class="coverage-pill coverage-pill-link" href="/cctv-grandes-tiendas-retail.html">Grandes tiendas y retail</a>
         <span class="coverage-pill">Bodegas y centros de distribución</span>
         <span class="coverage-pill">Oficinas</span>
         <a class="coverage-pill coverage-pill-link" href="/cctv-condominios-edificios.html">Condominios y edificios</a>
@@ -1371,6 +1389,27 @@
     <div class="biz-cta fade-up">
       <a href="/mantencion-cctv-empresas.html" class="btn-primary">Ver planes de mantención</a>
       <a href="mailto:contacto@guardiantech.cl?subject=Propuesta%20de%20servicios%20CCTV%20para%20empresa" class="btn-secondary">Pedir propuesta para mi empresa</a>
+    </div>
+  </div>
+</section>
+
+<!-- GRANDES TIENDAS -->
+<section id="grandes-tiendas" class="process-section">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="tag">Grandes tiendas y retail</div>
+      <h2>¿Cuántas cámaras de tu tienda están <span class="accent">grabando hoy?</span></h2>
+      <p>Instalamos desde cero, ampliamos y mantenemos sistemas de cámaras en tiendas. También resolvemos la tubería, las bajadas desde cielos altos y el cableado interior.</p>
+    </div>
+    <div class="retail-grid fade-up">
+      <figure class="retail-item"><div class="gallery-item"><img src="img/thumbs/retail-bajada-tubo-tienda.jpg" data-full="img/retail/bajada-tubo-tienda.jpg" width="600" height="750" alt="Cámara domo suspendida con bajada en tubo desde un cielo alto" loading="lazy"></div><figcaption>Bajada en tubo para cielos altos</figcaption></figure>
+      <figure class="retail-item"><div class="gallery-item"><img src="img/thumbs/retail-caja-metalica-flexible.jpg" data-full="img/retail/caja-metalica-flexible.jpg" width="600" height="750" alt="Cámara domo en caja metálica con tubo flexible" loading="lazy"></div><figcaption>Caja metálica y tubo flexible</figcaption></figure>
+      <figure class="retail-item"><div class="gallery-item"><img src="img/thumbs/retail-ptz-hikvision.jpg" data-full="img/retail/ptz-hikvision.jpg" width="600" height="750" alt="Cámara motorizada PTZ Hikvision en el cielo de una tienda" loading="lazy"></div><figcaption>PTZ para salas amplias</figcaption></figure>
+      <figure class="retail-item"><div class="gallery-item"><img src="img/thumbs/retail-domo-compacto.jpg" data-full="img/retail/domo-compacto.jpg" width="600" height="750" alt="Cámara domo compacta entre focos en riel" loading="lazy"></div><figcaption>Domo discreto entre focos</figcaption></figure>
+    </div>
+    <div class="biz-cta fade-up">
+      <a href="/cctv-grandes-tiendas-retail.html" class="btn-primary">Ver soluciones para tiendas</a>
+      <a href="https://api.whatsapp.com/send?phone=56984442165&text=Hola%20GuardianTech%2C%20soy%20%5BCARGO%5D%20de%20%5BEMPRESA%5D.%20Quiero%20una%20visita%20t%C3%A9cnica%20para%20las%20c%C3%A1maras%20de%20una%20tienda%20en%20%5BCOMUNA%5D." class="btn-secondary">Agendar visita técnica</a>
     </div>
   </div>
 </section>
@@ -1706,6 +1745,7 @@
         <ul>
           <li><a href="/cctv-condominios-edificios.html">CCTV Condominios</a></li>
           <li><a href="/cctv-empresas-bodegas.html">CCTV Empresas</a></li>
+          <li><a href="/cctv-grandes-tiendas-retail.html">Grandes tiendas</a></li>
           <li><a href="/mantencion-dvr-nvr.html">Mantención DVR/NVR</a></li>
           <li><a href="/mantencion-cctv-empresas.html">Mantención para empresas</a></li>
           <li><a href="/camaras-seguridad-villas-juntas-de-vecinos.html">Cámaras comunitarias</a></li>
